@@ -1,0 +1,1 @@
+learn pointers, classes (long), generics... After that, just use the videos on a needs basis.
